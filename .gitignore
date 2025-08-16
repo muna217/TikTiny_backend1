@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# Env & local data
+.env
+.env.*
+!.env.example
+data/
+uploads/
+uploads/videos/
+uploads/**
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
